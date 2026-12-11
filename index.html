@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Продвинутый Календарь</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calendar-container">
+        <div id="visit-count"></div>
+        <div class="controls-header">
+            <button id="prev-month" class="nav-button">&lt;</button>
+            <h2 id="month-year"></h2>
+            <button id="next-month" class="nav-button">&gt;</button>
+            <button id="toggle-tooltips-btn" class="nav-button toggle-btn">Вкл. подсказки</button>
+        </div>
+        <table class="calendar-table">
+            <thead>
+                <tr>
+                    <th>Пн</th>
+                    <th>Вт</th>
+                    <th>Ср</th>
+                    <th>Чт</th>
+                    <th>Пт</th>
+                    <th>Сб</th>
+                    <th>Вс</th>
+                </tr>
+            </thead>
+            <tbody id="calendar-body">
+                <!-- Дни календаря будут вставлены сюда JavaScript -->
+            </tbody>
+        </table>
+
+        <div class="event-section">
+            <h3 id="selected-day-title">События на: ---</h3>
+            <ul id="event-list">
+                <!-- События будут отображаться здесь -->
+            </ul>
+            <div class="add-event-form">
+                <input type="text" id="event-input" placeholder="Введите событие...">
+                <select id="event-category">
+                    <!-- Категории будут добавлены JavaScript -->
+                </select>
+                <button id="add-event-btn">Добавить</button>
+            </div>
+        </div>
+
+        <!-- Блок инструкции перенесен сюда -->
+        <div id="user-instructions-container">
+            <div class="instructions-header">
+                <h4>Как пользоваться календарем:</h4>
+                <button id="toggle-instructions-btn" class="nav-button toggle-btn instructions-toggle-btn">Свернуть</button>
+            </div>
+            <div id="user-instructions">
+                <ul>
+                    <li><strong>Навигация:</strong> Используйте стрелки &lt; и &gt; для перехода между месяцами.</li>
+                    <li><strong>Выбор дня:</strong> Кликните на дату, чтобы увидеть события за этот день.</li>
+                    <li><strong>События:</strong> Если есть события, их количество отображается как точка/число в ячейке. Цвет индикатора соответствует категории первого события.</li>
+                    <li><strong>Праздники:</strong> Отображаются с специальным индикатором и цветом.</li>
+                    <li><strong>Добавление событий:</strong> Введите название события, выберите категорию и нажмите "Добавить".</li>
+                    <li><strong>Длинные события:</strong> Полный текст события виден при наведении на него в списке.</li>
+                    <li><strong>Подсказки:</strong> При наведении на ячейку календаря появляется подсказка (дата, праздник, выходной, выбранное событие). Кнопкой "Вкл. подсказки" можно включать/отключать их.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
